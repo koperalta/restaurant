@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Order Form</title>
+    <style>
+        body { font-family: sans-serif; }
+        form { width: 300px; margin: 20px; }
+        fieldset { margin-bottom: 10px; border: 1px solid #999; padding: 5px 10px; }
+        legend { padding: 0 5px; }
+        .input-group { margin-bottom: 10px; }
+        label { display: inline-block; margin-right: 10px; }
+    </style>
+</head>
+<body>
+
+    <form action="TOTAL.php" method="POST">
+        <div class="input-group">
+            Name: <input type="text" name="cus_name" required maxlength="20">
+        </div>
+
+        <fieldset>
+            <legend>Status</legend>
+            <input type="radio" id="dinein" name="status" value="Dine-In" required>
+            <label for="dinein">Dine-In</label>
+            
+            <input type="radio" id="takeout" name="status" value="Take-Out" required>
+            <label for="takeout">Take-Out</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Size</legend>
+            <input type="radio" id="regular" name="size" value="Regular" required>
+            <label for="regular">Regular</label>
+            
+            <input type="radio" id="large" name="size" value="Large" required>
+            <label for="large">Large</label>
+        </fieldset>
+
+        <div class="input-group">
+            <input type="checkbox" id="cheese" name="cheese" value="Cheese">
+            <label for="cheese">Cheese</label><br>
+
+            <input type="checkbox" id="vegetables" name="vegetables" value="Vegetables">
+            <label for="vegetables">Vegetables</label><br>
+
+            <input type="checkbox" id="meat" name="meat" value="Meat">
+            <label for="meat">Meat</label>
+        </div>
+
+        <button type="submit" name="submit_order">Total</button>
+    </form>
+
+</body>
+</html>
